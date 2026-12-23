@@ -14,7 +14,7 @@ Sistem ini membantu dosen memeriksa daftar pustaka pada dokumen mahasiswa. Dosen
 - [ ] Penyimpanan riwayat dengan SQLite
 
 ## Arsitektur
-![Arsitektur sistem](arsitektur.png)
+![Arsitektur sistem](arsitektur.jpg)
 
 ## Teknologi
 Python, PyMuPDF, Streamlit, Requests, scikit-learn, Crossref API, OpenAlex API, SQLite
