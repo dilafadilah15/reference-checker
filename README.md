@@ -36,7 +36,6 @@ venv\Scripts\activate
 pip install -r requirements.txt
 python ekstrak_referensi.py
 ```
-Letakkan file PDF bernama `contoh.pdf` di folder yang sama.
 
 ## Status
 Progress 2: modul pembacaan PDF dan ekstraksi daftar pustaka selesai.
